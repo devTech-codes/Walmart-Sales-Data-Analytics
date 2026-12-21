@@ -147,7 +147,7 @@ All figures come from the cleaned data.
 - Ewallet is the top payment method in **75 of 100 branches**, credit card in 23 and cash in only 2.
 
 **2. Two categories generate about 81% of revenue**
-- Fashion accessories (~$489K) and Home and lifestyle (~$489K) each contribute about 40% of revenue and about $192K of profit each.
+- Fashion accessories and Home and lifestyle each contribute about 40% of revenue and about $192K of profit each.
 - The other four categories are small: Electronic accessories 6.5%, Food and beverages 4.4%, Sports and travel 4.3%, Health and beauty 3.9%.
 
 **3. Volume, not margin, drives profit**
@@ -209,17 +209,16 @@ These suggestions are based only on the findings above.
 
 The Excel dashboard includes KPI cards (Gross Revenue, Gross Profit, Avg. Order Value, Transactions, Avg. Rating) and visuals:
 
-| Visual | 
-|---|
-| Transactions and revenue by month |
-| Transactions by time of day |
-| Payment method split (transactions) 
-| Revenue and profit by category | 
-| Average basket size by category | 
-| Average basket size by city | 
-| Branches with steepest revenue decline | 
-| Top branches by gross revenue and AOV |
-| Weekday vs weekend transactions by category | 
+** Visual ** 
+1. Transactions and revenue by month 
+2. Transactions by time of day 
+3. Payment method split (transactions) 
+4. Revenue and profit by category 
+5. Average basket size by category 
+6. Average basket size by city | 
+7. Branches with steepest revenue decline  
+8. Top branches by gross revenue and AOV 
+9. Weekday vs weekend transactions by category 
 
 ![Walmart Sales Analytics Dashboard](https://github.com/devTech-codes/Walmart-Sales-Data-Analytics/blob/main/screenshots/Walmart%20Sales%20Analytics%20Dashboard.PNG)
 
@@ -260,7 +259,7 @@ Walmart Sales Analytics/
 1. **Install** SQL Server and SQL Server Management Studio (SSMS). The queries use T-SQL syntax.
 2. **Clone the repository**
    ```bash
-   git clone https://github.com/<your-username>/<your-repo-name>.git
+   git clone [https://github.com/devTech>/<your-repo-name>.git](https://github.com/devTech-codes/Walmart-Sales-Data-Analytics.git)
    ```
 3. **Create the database and import the data.** Run the first lines of `sql/data_emploration_cleaning_transformation.sql` to create `walmart_sales_analytics`. Then import `data/raw/Walmart Dataset.xlsx` into a table named `Walmart_dataset` using the SSMS *Import and Export Wizard*. Import `unit_price`, `date` and `profit_margin` as text, because the script converts them to proper data types.
 4. **Run the scripts in this order:**
