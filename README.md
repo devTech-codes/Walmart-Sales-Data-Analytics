@@ -259,7 +259,7 @@ Walmart Sales Analytics/
 1. **Install** SQL Server and SQL Server Management Studio (SSMS). The queries use T-SQL syntax.
 2. **Clone the repository**
    ```bash
-   git clone [https://github.com/devTech>/<your-repo-name>.git](https://github.com/devTech-codes/Walmart-Sales-Data-Analytics.git)
+   git clone https://github.com/devTech-codes/Walmart-Sales-Data-Analytics.git
    ```
 3. **Create the database and import the data.** Run the first lines of `sql/data_emploration_cleaning_transformation.sql` to create `walmart_sales_analytics`. Then import `data/raw/Walmart Dataset.xlsx` into a table named `Walmart_dataset` using the SSMS *Import and Export Wizard*. Import `unit_price`, `date` and `profit_margin` as text, because the script converts them to proper data types.
 4. **Run the scripts in this order:**
