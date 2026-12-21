@@ -55,8 +55,8 @@ The dataset is available on Kaggle dataset of about **10,000 invoices from 100 W
 
 These are the questions that our analysis answers
 
-| # | Business Question | On Dashboard |
-|---|---|---|
+| # | Business Question | 
+|---|---|
 | 1 | Which payment methods drive the highest number of transactions and total quantities sold? 
 | 2 | What are the top-rated categories driving customer satisfaction at each branch location?
 | 3 | Which day of the week sees the highest transaction volume at each branch? 
@@ -127,7 +127,7 @@ The exploration showed patterns in payments, categories, time of day, seasonalit
 
 Calculated in [`sql/KPIs.sql`](https://github.com/devTech-codes/Walmart-Sales-Data-Analytics/blob/main/sql/KPIs.sql):
 
-| KPI | Value | How it is calculated |
+| KPI | How it is calculated |
 |---|---|
 | Gross Revenue | Sum of `amount` |
 | Gross Profit | Sum of `amount × profit_margin` |
