@@ -1,13 +1,13 @@
-# 🛒 Walmart Sales Analytics: SQL & Excel Project
+# Walmart Sales Analytics: SQL & Excel Project
 
-## 📌 Project Overview
+## Project Overview
 
 This project analyzes Walmart retail sales data to uncover insights into overall business performance, payment behavior, product category profitability, branch and city performance, peak shopping times, basket size, seasonal sales patterns, and customer satisfaction.
 
 The dataset is available on Kaggle dataset of about **10,000 invoices from 100 Walmart branches across 98 cities (Jan 2019 – Dec 2023)**. Using **SQL Server (T-SQL)** for data cleaning, transformation, KPI calculation and business analysis, and **Microsoft Excel** for the interactive-style dashboard, the project turns raw transaction records into meaningful business insights that can support data-driven decision-making.
 
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Clean and prepare raw transaction data using SQL (duplicates, missing values, data types, date formats).
 - Calculate key business KPIs: Gross Revenue, Gross Profit, Average Order Value, Transactions and Average Rating.
@@ -17,7 +17,7 @@ The dataset is available on Kaggle dataset of about **10,000 invoices from 100 W
 - Present the key results in an Excel dashboard.
 
 
-## 📂 Dataset Description and Kaggle Source
+## Dataset Description and Kaggle Source
 
 - **Source:** [Walmart Sales Dataset on Kaggle](https://www.kaggle.com/datasets/najir0123/walmart-10k-sales-datasets)
 - **Raw size:** 10,051 rows × 11 columns
@@ -41,7 +41,7 @@ The dataset is available on Kaggle dataset of about **10,000 invoices from 100 W
 | amount | Total sale value = quantity × unit_price |
 
 
-## 🛠️ Tools and Technologies
+## Tools and Technologies
 
 - **SQL Server (T-SQL)**: Database creation, data cleaning, transformation, KPI calculation and all 19 business-question queries
 - **SQL techniques used**: Aggregations, `GROUP BY`, CTEs, window functions (`RANK`, `ROW_NUMBER`), `CASE` logic, subqueries, date/time functions (`DATENAME`, `DATEPART`, `FORMAT`, `DATEDIFF`)
@@ -51,7 +51,7 @@ The dataset is available on Kaggle dataset of about **10,000 invoices from 100 W
 
 ---
 
-## ❓ Business Questions
+## Business Questions
 
 These are the questions that our analysis answers
 
@@ -79,7 +79,7 @@ These are the questions that our analysis answers
 
 ---
 
-## 🧹 Data Cleaning and Preparation
+## Data Cleaning and Preparation
 
 Cleaning was done in SQL Server. See [`sql/data_emploration_cleaning_transformation.sql`](https://github.com/devTech-codes/Walmart-Sales-Data-Analytics/blob/main/sql/data_emploration_cleaning_transformation.sql).
 
@@ -98,7 +98,7 @@ Cleaning was done in SQL Server. See [`sql/data_emploration_cleaning_transformat
 
 **Result:** 10,051 raw rows → **9,969 clean rows**.
 
-## 🔍 Exploratory Data Analysis
+## Exploratory Data Analysis
 
 Before start answering the business questions, I explored the data with SQL to understand its structure:
 
@@ -123,7 +123,7 @@ The exploration showed patterns in payments, categories, time of day, seasonalit
 
 ---
 
-## 📈 KPIs
+## KPIs
 
 Calculated in [`sql/KPIs.sql`](https://github.com/devTech-codes/Walmart-Sales-Data-Analytics/blob/main/sql/KPIs.sql):
 
@@ -138,7 +138,7 @@ Calculated in [`sql/KPIs.sql`](https://github.com/devTech-codes/Walmart-Sales-Da
 
 ---
 
-## 💡 Key Findings and Insights
+## Key Findings and Insights
 
 All figures come from the cleaned data.
 
@@ -191,7 +191,7 @@ All figures come from the cleaned data.
 
 ---
 
-## ✅ Business Recommendations
+## Business Recommendations
 
 These suggestions are based only on the findings above.
 
@@ -205,7 +205,7 @@ These suggestions are based only on the findings above.
 
 ---
 
-## 📊 Dashboard Preview
+## Dashboard Preview
 
 The Excel dashboard includes KPI cards (Gross Revenue, Gross Profit, Avg. Order Value, Transactions, Avg. Rating) and visuals:
 
@@ -225,7 +225,7 @@ The Excel dashboard includes KPI cards (Gross Revenue, Gross Profit, Avg. Order 
 📄 [View the dashboard as PDF](https://github.com/devTech-codes/Walmart-Sales-Data-Analytics/blob/main/dashboard/Walmart%20Sales%20Analytics%20Dashboard.pdf)
 
 
-## 📁 Project Folder Structure
+## Project Folder Structure
 
 ```
 Walmart Sales Analytics/
@@ -252,7 +252,7 @@ Walmart Sales Analytics/
 ```
 
 
-## ▶️ How to Run the Project
+## How to Run the Project
 
 ### SQL analysis
 
@@ -274,7 +274,7 @@ Walmart Sales Analytics/
 3. Or view the exported PDF in the `dashboard/` folder.
 
 
-## 🏁 Conclusion
+## Conclusion
 
 In this project I cleaned a retail transaction dataset in SQL Server (removing 51 duplicates and 31 incomplete rows, fixing data types and dates, and creating a revenue column), calculated 5 core KPIs, and answered 19 business questions that I formulated myself. I presented the key results in an Excel dashboard.
 
@@ -283,9 +283,9 @@ The main takeaways are that **Fashion accessories and Home and lifestyle drive a
 **Skills demonstrated:** SQL (CTEs, window functions, date functions, aggregations), data cleaning and validation, KPI design, business question formulation, Excel dashboarding, and turning data into business insights.
 
 
-## 🙋 About Me
+## About Me
 
 **Ekta Ade**: Data Analyst  
-📧 [ektaade407@gmail.com](mailto:ektaade407@gmail.com) | 💼 [LinkedIn](https://www.linkedin.com/in/ektaade27/) | 🐙 [GitHub](https://github.com/devTech-codes/)
+ [ektaade407@gmail.com](mailto:ektaade407@gmail.com) |  [LinkedIn](https://www.linkedin.com/in/ektaade27/) |  [GitHub](https://github.com/devTech-codes/)
 
-⭐ If you found this project useful, feel free to star the repository!
+If you found this project useful, feel free to star the repository!
