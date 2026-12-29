@@ -222,7 +222,7 @@ The Excel dashboard includes KPI cards (Gross Revenue, Gross Profit, Avg. Order 
 
 ![Walmart Sales Analytics Dashboard](https://github.com/devTech-codes/Walmart-Sales-Data-Analytics/blob/main/screenshots/Walmart%20Sales%20Analytics%20Dashboard.PNG)
 
-📄 [View the dashboard as PDF](https://github.com/devTech-codes/Walmart-Sales-Data-Analytics/blob/main/dashboard/Walmart%20Sales%20Analytics%20Dashboard.pdf)
+[View the dashboard as PDF](https://github.com/devTech-codes/Walmart-Sales-Data-Analytics/blob/main/dashboard/Walmart%20Sales%20Analytics%20Dashboard.pdf)
 
 
 ## Project Folder Structure
